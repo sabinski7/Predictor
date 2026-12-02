@@ -1,10 +1,10 @@
 {
- "ultima_zi": "2026-12-01",
+ "ultima_zi": "2026-12-02",
  "candidati": [],
- "rulari": 50,
+ "rulari": 51,
  "ultima_cautare": {
   "reguli": 14380,
-  "ture_cautare": 22370,
+  "ture_cautare": 22387,
   "ture_validare": 10000,
   "cel_mai_bun_validare": 0.0533
  }
