@@ -26,6 +26,10 @@ Notebook Deepnote care propune până la 9 numere (1–20) pentru următoarea ex
 
 > Pe istoricul actual (30.497 extrageri), niciun model nu bate semnificativ șansa pură: top-7 nimerește ~34,7%, față de 35% la întâmplare.
 
+## Concurs live de strategii
+
+`automat/concurs.py` pune să joace în paralel, de la 6 decembrie 2026, 18 strategii de câte 11 numere: calde și reci pe 17–1.000 de ture, 3 seturi fixe, 11 numere la întâmplare, propunerile notebook-ului completate până la 11 și 3 reguli care schimbă strategia din mers (mereu pe cea mai bună recentă; sub 55% → cea mai bună; peste 55% → cea mai slabă). Numerele fiecărei strategii se îngheață înainte de extragere. Bancă fictivă: 1.000 lei, 10 lei pe tură, cota 1,73. Rezultatele sunt în `concurs.csv`, clasamentul în `concurs_clasament.md`, iar după extragerea de la 23:00 clasamentul vine și pe Telegram.
+
 ## Cercetare: se poate crește acuratețea?
 
 Scripturile din `cercetare/` (se rulează din rădăcina repo-ului, cu `scikit-learn` și `lightgbm` instalate) au căutat sistematic un avantaj:

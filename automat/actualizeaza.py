@@ -269,6 +269,15 @@ def send_both(added):
         top = ""
     if top:
         send_telegram(top)
+    try:  # concursul de strategii (bancă fictivă): clasament zilnic pe Telegram după extragerea de la 23:00
+        import concurs
+        concurs.update()
+        if any(dt.hour == ULTIMA_ORA for dt, _ in added):
+            msg = concurs.message()
+            if msg:
+                send_telegram(msg)
+    except Exception as e:
+        gh_note("warning", f"Concursul de strategii: {e}")
     try:  # test pe date noi, doar în CSV (fără mesaj pe Telegram)
         import istoric_reguli
         istoric_reguli.update()
